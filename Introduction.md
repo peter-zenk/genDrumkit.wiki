@@ -12,4 +12,7 @@ For the free drum machine [Hydrogen](http://hydrogen-music.org/) more than 100 k
 
 And this is what the first version does, although I hope the tool is architected in such a way that it can support other formats for import and export in the future.
 
+## Quick Overview
+The tool imports a drum kit (e.g. in Hydrogen format), optionally reads a CSV map file (to assigen instruments to audio outputs) and exports the drum DB in a different format (e.g. DrumGizmo)
+
 Back [Home](https://github.com/peter-zenk/genDrumkit/wiki)
