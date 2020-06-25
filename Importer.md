@@ -13,8 +13,6 @@ If the source Hydrogen kit has stereo samples use option `-hg_stereo` and a left
 
 Please note that the number of audio outputs might be restricted depending on the target format (DrumGizmo supports 16 audio outputs which is 8 stereo audio outputs)
 
-Back to [Home](https://github.com/peter-zenk/genDrumkit/wiki)
-
 Please also see page [Map File](https://github.com/peter-zenk/genDrumkit/wiki/Map-File)
 
 ### Proposed Work Flow
@@ -46,4 +44,6 @@ This will create a `<drum_kit>.tmpl.csv` file.
 
 `genDrumkit --hg_db <drum_kit>.h2drumkit --channel_map <drum_kit>.csv`
 
+
+Back to [Home](https://github.com/peter-zenk/genDrumkit/wiki)
 
