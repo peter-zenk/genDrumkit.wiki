@@ -1,4 +1,4 @@
-genDrumkit - transform a drum kit from one format to another one
+Save the planet, make music !
 
 Autor: Peter Zenk
 
