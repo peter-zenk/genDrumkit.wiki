@@ -1,6 +1,19 @@
 # Drum Kit Importer
 
+## Dummy Importer
+
+To create a default skeleton this ` dummy importer` exists that uses hard-coded settings.
+
+Invocation:
+
+`genDrumkit --impFmt DUMMY` 
+
+`genDrumkit --impFmt DUMMY --kit_name ThisKit`
+
+
 ## Hydrogen Importer
+
+This is the current default importer.
 
 The Hydrogen drum kit format `<kit_name>.h2drumkit` basically is a (sometimes gzip'ed) tar archive containing the audio samples and a `drumkit.xml` file.
 
