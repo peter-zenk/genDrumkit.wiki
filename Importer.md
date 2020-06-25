@@ -15,18 +15,18 @@ Invocation:
 
 This is the current default importer.
 
-The Hydrogen drum kit format `<kit_name>.h2drumkit` basically is a (sometimes gzip'ed) tar archive containing the audio samples and a `drumkit.xml` file.
+[Hydrogen](http://hydrogen-music.org/) is an open source drum machine. The Hydrogen drum kit DB `<kit_name>.h2drumkit` basically is a (sometimes gzip'ed) tar archive containing the audio samples and a `drumkit.xml` file.
 
 ### Mapping from Instrument to Audio Channel
-There are two options for generating the mapping from the instruments to the audio output channels.
+The Hydrogen format does not contain mapping from instruments to audio output channel. This will be handled by the tool. There are two options to define the audio output channels and map the instrument outputs to the audio output channels.
 
-By default the instruments will be generated with one internal output which can be connected to any of the (mono) audio channels.
+By default the instruments will be generated with one internal output (mono) which can be connected to any of the (mono) audio channels.
 
-If the source Hydrogen kit has stereo samples use option `-hg_stereo` and a left and a right internal will be created for each instrument. Each of the external output channels wil also be create as a left and a right output and the stereo instrument outputs  will be mapped to these external stereo audio outputs.
+If the source Hydrogen kit has stereo samples use option `-hg_stereo` and a left and a right internal output will be created for each instrument. Each of the external output channels will also be create as a left and a right output and the stereo instrument outputs  can be mapped to these external stereo audio outputs.
 
 Please note that the number of audio outputs might be restricted depending on the target format (DrumGizmo supports 16 audio outputs which is 8 stereo audio outputs)
 
-Please also see page [Map File](https://github.com/peter-zenk/genDrumkit/wiki/Map-File)
+The mapping is done in a CSV side file. please also see page [Map File](https://github.com/peter-zenk/genDrumkit/wiki/Map-File)
 
 ### Proposed Work Flow
 The proposed workflow is this:
