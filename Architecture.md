@@ -18,7 +18,7 @@ The tool consist of the following building blocks:
 
 ## Flow of Operation
 
-This is the main programm flow
+This is the main programm flow:
 
 1. Read in command line, set parameters, configure importer and exporter
 
