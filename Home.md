@@ -1,6 +1,6 @@
 # Table of Contents 
 
-[Intruduction](https://github.com/peter-zenk/genDrumkit/wiki/Introduction)
+[Introduction](https://github.com/peter-zenk/genDrumkit/wiki/Introduction)
 
 [Importer](https://github.com/peter-zenk/genDrumkit/wiki/Importer)
 
