@@ -18,6 +18,7 @@ It basically consists of XML files and related audio samples:
 The structure is very flexible by having all path names defined in the XML files.
 
 ### Generated Directory Structure
+The tool generates the following structure
 
 ```
 <name>/
