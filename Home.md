@@ -1,4 +1,4 @@
-# Table of Contents 
+# genDrumkit - Table of Contents 
 
 ## [Introduction](https://github.com/peter-zenk/genDrumkit/wiki/Introduction)
 
