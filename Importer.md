@@ -7,7 +7,11 @@ The Hydrogen drum kit format <some_kit>.h2drumkit basically is a (sometimes gzip
 The proposed workflow is this.
 
 1 Check the Hydrogen file. Convert with default values.
+
 2. Create the template
+
 3. Edit the template and assign the instruments to outputs.
+
 4. Run the tool with the map file to create the drum kit.
+
 5. Test the the generated drum kit with the target plugin.
