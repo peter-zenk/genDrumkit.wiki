@@ -8,10 +8,10 @@ The proposed workflow is this.
 
 1. Check the Hydrogen file. Convert with default values.
 
-2. Create the template map file.
+2. Run the tool to create the template map file.
 
 3. Edit the template map file and assign the instruments to outputs.
 
 4. Run the tool with the map file to create the drum kit.
 
-5. Test the the generated drum kit with the target plugin.
+5. Test the generated drum kit with the target plugin.
