@@ -12,4 +12,4 @@ For the free drum machine Hydrogen more than 100 kits can be found on the intern
 
 And this is what the first version does, although I hope the tool is architected in such a way that it can support other formats for import and export in the future.
 
-Back [Home](Back to [Home](https://github.com/peter-zenk/genDrumkit/wiki))
+Back [Home](https://github.com/peter-zenk/genDrumkit/wiki)
