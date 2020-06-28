@@ -1,5 +1,3 @@
-Save the planet, make music !
+Save the planet, make music ! 
 
-Autor: Peter Zenk
-
-Email: email@peterzenk.de
+Peter Zenk          -         email@peterzenk.de
