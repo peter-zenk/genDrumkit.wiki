@@ -3,6 +3,8 @@
 ## Quick Overview
 The tool imports a drum kit (e.g. in Hydrogen format), optionally reads a CSV map file (to assign instruments to audio outputs) and exports the drum DB in a different format (e.g. DrumGizmo)
 
+See chapter [Hydrogen Importer](https://github.com/peter-zenk/genDrumkit/wiki/Importer#hydrogen-importer) for some invocation examples.
+
 ## Motivation
 For home recording with the open source DAW Ardour on Linux most of the time I use the X42 AVL drum plugin which is perfectly fine. Every now and then I would like to use a different drum sound. There are lots of free drum kits available in various formats but most of them only can be used in a stereo output environment. 
 
