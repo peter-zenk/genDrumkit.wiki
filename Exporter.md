@@ -11,7 +11,7 @@ It basically consists of XML files and related audio samples:
 
 * Midi map XML:  assigns midi notes to instruments
 
-* instrument XML: one per instrument assigning audio samples 
+* Instrument XML: one per instrument assigning audio samples 
 
 * Audio files: at least *.wav and *.flac supported, multi-layer, multi-channel
 
