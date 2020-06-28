@@ -1,9 +1,15 @@
 ## Navigation
 
 * [Introduction](https://github.com/peter-zenk/genDrumkit/wiki/Introduction)
-** [DrumGizmo](https://github.com/peter-zenk/genDrumkit/wiki/Exporter#drumgizmo-exporter)
+  * [Quick Overview](https://github.com/peter-zenk/genDrumkit/wiki/Introduction#quick-overview)
+  * [Motiviation](https://github.com/peter-zenk/genDrumkit/wiki/Introduction#motivation)
 * [Importer](https://github.com/peter-zenk/genDrumkit/wiki/Importer)
+  * [Dummy Importer](https://github.com/peter-zenk/genDrumkit/wiki/Importer#dummy-importer)
+  * [Hydrogen Importer](https://github.com/peter-zenk/genDrumkit/wiki/Importer#hydrogen-importer)
 * [Exporter](https://github.com/peter-zenk/genDrumkit/wiki/Exporter)
+  * [DrumGizmo](https://github.com/peter-zenk/genDrumkit/wiki/Exporter#drumgizmo-exporter)
 * [Map File](https://github.com/peter-zenk/genDrumkit/wiki/Map-File)
 * [Architecture](https://github.com/peter-zenk/genDrumkit/wiki/Architecture)
+  * [Building Blocks](https://github.com/peter-zenk/genDrumkit/wiki/Architecture#building-blocks)
+  * [Flow of Operation](https://github.com/peter-zenk/genDrumkit/wiki/Architecture#flow-of-operation)
 * [Bugs and Issues](https://github.com/peter-zenk/genDrumkit/wiki/Bugs-and-Issues)
