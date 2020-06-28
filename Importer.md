@@ -43,17 +43,18 @@ The proposed workflow is this:
 
 ### Example Invocations
 
-#### Convert Hydrogen DB with default parameters:
+Convert Hydrogen DB with default parameters (and default mapping which might be useless due to many audio outputs.)
 
 `genDrumkit --hg_db <drum_kit>.h2drumkit`
 
-#### Create map template CSV from  Hydrogen DB:
+
+Create a map template CSV from the Hydrogen DB. This will generate a `<drum_kit>.tmpl.csv` file:
 
 `genDrumkit --hg_db <drum_kit>.h2drumkit -hg_mode TPL`
 
-This will create a `<drum_kit>.tmpl.csv` file.
 
-#### Create map template CSV from  Hydrogen DB:
+
+Import a Hydrogen DB and export a drum kit in the default format.
 
 `genDrumkit --hg_db <drum_kit>.h2drumkit --channel_map <drum_kit>.csv`
 
