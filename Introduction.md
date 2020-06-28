@@ -10,7 +10,7 @@ For home recording with the open source DAW Ardour on Linux most of the time I u
 
 However, I would like to have a dedicated output per instrument, so I can have full control per instrument for mixing and effect processing.
 
-I did some research and the plugins that I found useful for this purpose (support for multiple outputs) were the [LSP Multi-Sampler](Lhttps://lsp-plug.in/?page=manuals&section=multisampler_x48_do) (which comes in versions with 12, 24 and 48 outputs) and [DrumGizmo](https://drumgizmo.org/) that supports up to 16 audio outputs.
+I did some research and the plugins that I found useful for this purpose (support for multiple outputs) were the LSP Multi-Sampler (which comes in versions with [12](https://lsp-plug.in/?page=manuals&section=multisampler_x12_do), [24](https://lsp-plug.in/?page=manuals&section=multisampler_x24_do) and [48](https://lsp-plug.in/?page=manuals&section=multisampler_x48_do) outputs) and [DrumGizmo](https://drumgizmo.org/) that supports up to 16 audio outputs.
 
 However, only a small number of - albeit high quality - drum kits are available for DrumGizmo, none for the LSP player.
 
