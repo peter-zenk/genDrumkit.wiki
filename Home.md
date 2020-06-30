@@ -12,4 +12,4 @@ Transform a drum kit from one to another format
 
 1. ### [Architecture](https://github.com/peter-zenk/genDrumkit/wiki/Architecture)
 
-1. ### [Bugs, Issues, Features](https://github.com/peter-zenk/genDrumkit/wiki/Bugs-and-Issues)
+1. ### [Bugs, Issues, Features](https://github.com/peter-zenk/genDrumkit/wiki/Bugs,-Issues,-Features)
