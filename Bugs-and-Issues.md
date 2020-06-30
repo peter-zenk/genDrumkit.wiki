@@ -11,5 +11,7 @@
 
 1. Create a midi file to play all instruments at least once (demo sequence)
 
+1. Create a text, pdf ... file to document the generated drum kit
+
 
 Back [Home](https://github.com/peter-zenk/genDrumkit/wiki)
