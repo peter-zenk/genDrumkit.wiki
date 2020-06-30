@@ -3,11 +3,13 @@
 1. XML files are not pretty-printed. Use a decent XML editor like `XML Copy Editor` to view the generated XML files
 
 
-### Feature requests
+### Feature Wishlist
 
 1. Add an importer to import from file system directly using a defined structure and naming conventions
 
 1. Add an importer to read SFZ sound fonts
+
+1. Create a midi file to play all instruments at least once (demo sequence)
 
 
 Back [Home](https://github.com/peter-zenk/genDrumkit/wiki)
