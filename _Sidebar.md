@@ -12,4 +12,4 @@
 * [Architecture](https://github.com/peter-zenk/genDrumkit/wiki/Architecture)
   * [Building Blocks](https://github.com/peter-zenk/genDrumkit/wiki/Architecture#building-blocks)
   * [Flow of Operation](https://github.com/peter-zenk/genDrumkit/wiki/Architecture#flow-of-operation)
-* [Bugs and Issues](https://github.com/peter-zenk/genDrumkit/wiki/Bugs-and-Issues)
+* [Bugs, Issues, Features](https://github.com/peter-zenk/genDrumkit/wiki/Bugs-and-Issues)
