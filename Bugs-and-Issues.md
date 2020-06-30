@@ -3,7 +3,7 @@
 1. XML files are not pretty-printed. Use a decent XML editor like `XML Copy Editor` to view the generated XML files
 
 
-### Feature Wishlist
+### Feature Wish List
 
 1. Add an importer to import from file system directly using a defined structure and naming conventions
 
