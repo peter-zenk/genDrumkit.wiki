@@ -5,6 +5,8 @@
 
 ### Feature Wish List
 
+1. Create a real package that can be installed via setup.py (not working at the moment)
+
 1. Add an importer to import from file system directly using a defined structure and naming conventions
 
 1. Add an importer to read SFZ sound fonts
