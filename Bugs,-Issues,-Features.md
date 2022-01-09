@@ -3,7 +3,7 @@
 1. XML files are not pretty-printed. Use a decent XML editor like `XML Copy Editor` to view the generated XML files
 
 
-### Feature Wish List
+### Missing Features
 
 1. Create a real package that can be installed via setup.py (not working at the moment)
 
