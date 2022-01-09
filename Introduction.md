@@ -1,7 +1,10 @@
 # genDrumkit
 
 ## Quick Overview
-The tool imports a drum kit (e.g. in Hydrogen format), optionally reads a CSV map file (to assign instruments to audio outputs) and exports the drum DB in a different format (e.g. DrumGizmo)
+The tool 
+* imports a drum kit (e.g. in Hydrogen format), 
+* optionally reads a CSV map file (to assign instruments to audio outputs) and 
+* exports the drum DB in a different format (e.g. DrumGizmo)
 
 See chapter [Hydrogen Importer](https://github.com/peter-zenk/genDrumkit/wiki/Importer#example-invocations) for some invocation examples.
 
