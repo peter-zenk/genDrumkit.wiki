@@ -3,6 +3,7 @@
 * [Introduction](https://github.com/peter-zenk/genDrumkit/wiki/Introduction)
   * [Quick Overview](https://github.com/peter-zenk/genDrumkit/wiki/Introduction#quick-overview)
   * [Motivation](https://github.com/peter-zenk/genDrumkit/wiki/Introduction#motivation)
+  * [Work FLow](https://github.com/peter-zenk/genDrumkit/wiki/Introduction#example-workflow)
 * [Importer](https://github.com/peter-zenk/genDrumkit/wiki/Importer)
   * [Dummy Importer](https://github.com/peter-zenk/genDrumkit/wiki/Importer#dummy-importer)
   * [Hydrogen Importer](https://github.com/peter-zenk/genDrumkit/wiki/Importer#hydrogen-importer)
