@@ -23,20 +23,8 @@ And this is what the first version does, although I hope the tool is architected
 
 ## Example Workflow
 
-### Create template csv file from Hydrogen drum kit DB
-```
-./genDrumkit -hgd <dir_path>/myKit.h2drumkit -hgmo TPL
+See [Hydrogen Workflow](https://github.com/peter-zenk/genDrumkit/wiki/Importer#example-invocations) for an example work flow.
 
-```
-### Modify the Map Template
-
-Use your favorite editor to add required information to the map file.
-See the header of the template for syntax information
-
-### Create the drum kit for DrumGizmo
-```
-./genDrumkit -hgd <dir_path>/myKit.h2drumkit -cm myKit.csv
-```
 
 
 Back [Home](https://github.com/peter-zenk/genDrumkit/wiki)
