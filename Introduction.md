@@ -21,6 +21,22 @@ For the free drum machine [Hydrogen](http://hydrogen-music.org/) more than 100 k
 
 And this is what the first version does, although I hope the tool is architected in such a way that it can support other formats for import and export in the future.
 
+## Example Workflow
+
+### Create template csv file from Hydrogen drum kit DB
+```
+./genDrumkit -hgd <dir_path>/myKit.h2drumkit -hgmo TPL
+
+```
+### Modify the Map Template
+
+Use your favorite editor to add required information to the map file.
+See the header of the template for syntax information
+
+### Create the drum kit for DrumGizmo
+```
+./genDrumkit -hgd <dir_path>/myKit.h2drumkit -cm myKit.csv
+```
 
 
 Back [Home](https://github.com/peter-zenk/genDrumkit/wiki)
