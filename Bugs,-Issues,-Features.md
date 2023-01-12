@@ -2,7 +2,7 @@
 
 1. Handling of Hydrogen XML with name spaces does not work currently
 1. XML files are not pretty-printed. Use a decent XML editor like `XML Copy Editor` to view the generated XML files
-1. If a map file is used, instrument identifiers must not contain a literal ','
+1. If a map file is used, instrument identifiers must not contain a literal ',' and '"'
 1. Generating a map template does not remove temp data for hydrogen
 
 
