@@ -1,6 +1,7 @@
 ### Known Bugs and Issues
 
 1. XML files are not pretty-printed. Use a decent XML editor like `XML Copy Editor` to view the generated XML files
+1. If a map file is used, instrument identifiers must not contain a literal ','
 
 
 ### Missing Features
